@@ -37,7 +37,7 @@
 [Sinon](https://www.google.com/search?q=Sinon)
 * **Continuous Integration:** 
 [Semaphore](https://www.google.com/search?q=Semaphore), 
-[Shippable](https://www.google.com/search?q=Shippable).
+[Shippable](https://www.google.com/search?q=Shippable)
 * **Генераторы статичных сайтов:** 
 [DocPad](https://www.google.com/search?q=DocPad), 
 [Metalsmith](https://www.google.com/search?q=Metalsmith), 
@@ -45,7 +45,7 @@
 [Brunch](https://www.google.com/search?q=Brunch)
 * **Бесплатные хостинги:** 
 [OpenShift](https://www.google.com/search?q=OpenShift), 
-[Heroku](https://www.google.com/search?q=Heroku).
+[Heroku](https://www.google.com/search?q=Heroku)
 * **IDE/редактор:** 
 [WebStorm](https://www.google.com/search?q=WebStorm), 
 [Atom](https://www.google.com/search?q=Atom), 
