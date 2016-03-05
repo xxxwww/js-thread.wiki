@@ -4,7 +4,7 @@
 
 ***
 
-#### СПИСОК ИНСТРУМЕНТОВ ДЛЯ РАЗЛИЧНЫХ ЦЕЛЕЙ
+#### Список инструментов для различных целей
 * **Front-end:** 
 [jQuery](https://www.google.com/search?q=jQuery), 
 [Angular](https://www.google.com/search?q=Angular), 
